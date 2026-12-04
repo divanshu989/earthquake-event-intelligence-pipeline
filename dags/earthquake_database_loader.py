@@ -83,7 +83,7 @@ with DAG(
     dag_id="earthquake_database_loader",
     description="Load processed earthquake events into PostgreSQL",
     start_date=datetime(2026, 1, 1, tzinfo=timezone.utc),
-    schedule="*/5 * * * *",
+    schedule=None,
     catchup=False,
     tags=["earthquake", "database"],
 ) as dag:

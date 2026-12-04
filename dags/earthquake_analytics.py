@@ -90,7 +90,7 @@ with DAG(
     dag_id="earthquake_analytics",
     description="Calculate summary insights from processed earthquake events",
     start_date=datetime(2026, 1, 1),
-    schedule_interval="*/5 * * * *",
+    schedule_interval=None,
     catchup=False,
     tags=["earthquake", "analytics"],
 ) as dag:

@@ -101,7 +101,7 @@ with DAG(
     dag_id="earthquake_transformation",
     description="Clean and standardize raw USGS earthquake records",
     start_date=datetime(2026, 1, 1),
-    schedule_interval="*/5 * * * *",
+    schedule_interval=None,
     catchup=False,
     tags=["earthquake", "transformation"],
 ) as dag:

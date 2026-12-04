@@ -75,7 +75,7 @@ with DAG(
     dag_id="earthquake_ingestion",
     description="Fetch recent earthquake events from the USGS GeoJSON feed",
     start_date=datetime(2026, 1, 1),
-    schedule_interval="*/5 * * * *",
+    schedule_interval=None,
     catchup=False,
     tags=["earthquake", "ingestion"],
 ) as dag:
