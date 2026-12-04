@@ -1,0 +1,20 @@
+{
+  "name": "Earthquake Event Intelligence Pipeline",
+  "image": "mcr.microsoft.com/devcontainers/base:debian-12",
+  "features": {
+    "ghcr.io/devcontainers/features/docker-in-docker:2": {}
+  },
+  "privileged": true,
+  "init": true,
+  "forwardPorts": [8080, 3000],
+  "portsAttributes": {
+    "8080": {
+      "label": "Airflow",
+      "onAutoForward": "notify"
+    },
+    "3000": {
+      "label": "Metabase",
+      "onAutoForward": "notify"
+    }
+  }
+}

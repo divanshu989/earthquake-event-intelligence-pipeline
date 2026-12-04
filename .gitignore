@@ -1,0 +1,28 @@
+# Environment variables and secrets
+.env
+.env.*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Airflow runtime files
+logs/
+airflow.db/
+
+# Generated pipeline data
+data/raw/*
+data/processed/*
+data/analytics/*
+
+# Keep placeholder files, if added later
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/analytics/.gitkeep
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
